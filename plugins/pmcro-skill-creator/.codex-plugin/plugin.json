@@ -1,0 +1,16 @@
+{
+  "name": "pmcro-skill-creator",
+  "version": "0.3.0",
+  "description": "Inspect skill authoring and validation requirements.",
+  "skills": "./skills/",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "developerName": "Planner Agent",
+    "displayName": "PMCR-O skill-creator",
+    "longDescription": "Inspect skill authoring and validation requirements.",
+    "shortDescription": "Inspect skill-creator"
+  }
+}

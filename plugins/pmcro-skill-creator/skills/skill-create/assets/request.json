@@ -1,0 +1,5 @@
+{
+  "name": "example-review",
+  "description": "Review an authorized configuration.",
+  "instructions": "Inspect the target, verify the result, and report evidence."
+}

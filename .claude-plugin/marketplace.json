@@ -1,0 +1,23 @@
+{
+  "name": "skill-agent",
+  "owner": {
+    "name": "PMCR-O Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "skill",
+      "source": "./plugins/skill",
+      "description": "Governed skill discovery and routing, escalating missing plugin-level capabilities to Plugin Agent."
+    },
+    {
+      "name": "pmcro-skill-creator",
+      "source": "./plugins/pmcro-skill-creator",
+      "description": "Inspect skill authoring and validation requirements."
+    },
+    {
+      "name": "agent-skills",
+      "source": "./plugins/agent-skills",
+      "description": "Author and validate Agent Plugins 1.0.0 packages, configure MCP, and bind remote A2A agents using a PMCR-O client extension."
+    }
+  ]
+}

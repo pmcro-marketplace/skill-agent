@@ -1,0 +1,8 @@
+{
+  "name": "skill",
+  "version": "0.2.3",
+  "description": "Governed skill discovery and routing, escalating missing plugin-level capabilities to Plugin Agent.",
+  "author": {
+    "name": "Planner Agent"
+  }
+}

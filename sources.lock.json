@@ -1,0 +1,76 @@
+{
+  "skill": {
+    "version": "0.2.3",
+    "skills": [
+      "skill"
+    ],
+    "sha256": {
+      ".claude-plugin/plugin.json": "473e1568c1b9e7292b6c9dad8a08bb98a25e067861adc7cbd1ab84346f3933aa",
+      ".codex-plugin/plugin.json": "cfbb4671604e90ab86fc684ada4824d912f9d72a8380bdc6c936f72ea79e1e9d",
+      "INVOCATION.md": "c595acc965533ae9d9f5dfbb2b232b1b7a2d3864efb175f178aae26db9d544f0",
+      "plugin.json": "fee5fc25063d4f6b8e6839ee6a51b931d2bf763890b218933be4fbab32abe8b9",
+      "README.md": "8cc4268602320944b74a861424ab1e4cc2ef0485df9f61147c146d23907d0802",
+      "skills/skill/assets/request.json": "41871d30833b2cce602505e5fc00a3d14b81dfad86ccc1440aeb70e1dc6f7fb7",
+      "skills/skill/references/contract.md": "f6884c3056b2e3e0ad87f930fdb8f52ed174f74fc73ed3e3a6b4be31cf568037",
+      "skills/skill/scripts/validate.py": "436e80665b3e1111ab86024a565cd71b12900d73e06f82458aacd02ada7ed8d4",
+      "skills/skill/SKILL.md": "f53a52cf5a0bdeb1bab2cc3fab4a657341c23a823e92df5a183c44b6176d5b3d"
+    }
+  },
+  "pmcro-skill-creator": {
+    "version": "0.3.0",
+    "skills": [
+      "pmcro-skill-creator",
+      "skill-create"
+    ],
+    "sha256": {
+      ".claude-plugin/plugin.json": "67d16b55a8f6808ddb3dfbc0ecfaf0ef75ea20ee6bec5fb57867eebbd8dde67d",
+      ".codex-plugin/plugin.json": "81d4df063b33d42c1c385563fe149f14f91e3cb4a7e6c7360cb81d18d0986dc3",
+      "agents/pmcro-skill-creator-agent.md": "2c53d3f5a5f0a384667441d2c1ac06b582f31789ac3ec0ab7a4f3530d75b4864",
+      "plugin.json": "a16bcfbee08b91e0b2da5dafa9899c6e50a269160bb59873b03a0f3728564386",
+      "skill-creator/README.md": "b5c4282e09efb85eeddb8505ea2f32f7a139e51383d70bfdc17893d024a8bb25",
+      "skills/pmcro-skill-creator/assets/domain.json": "7000587fae2a5567dd156fefda0cc58ec968ddd22b9b91b98520972ef676394a",
+      "skills/pmcro-skill-creator/references/domain.md": "34ecff0e6973cd08762bd5661c2e2a90ff00e56de3903017cdcc58f572851c7c",
+      "skills/pmcro-skill-creator/scripts/inspect.py": "9e362ebc64e0c58ebd8ac0e6b357c75aba7177b3cf18712a15a660c282dfad11",
+      "skills/pmcro-skill-creator/SKILL.md": "64c40314ecf5353cdcdf70ac150aa502ba4b9f0af16204cf59c21c225009a1ae",
+      "skills/skill-create/assets/request.json": "7a1a90558fc57a2d5c963d2e5cfecf621b4bb5eac320365570528d1687594e32",
+      "skills/skill-create/assets/validate.py": "a5ac82964009988e6f3376eb199668f6924e3b0aeb5f168020393a8db21b6ab2",
+      "skills/skill-create/references/contract.md": "1ec2d7e33dbeed9af0d274a57b74bac8cfc5d42355a108d91f0274c3f8f1cc88",
+      "skills/skill-create/scripts/create.py": "80b88a50c23cd0885e994876873a35c0dd6f57aa591532fda01eaa0564391a93",
+      "skills/skill-create/SKILL.md": "7fa829c62268b1ed431d28b46f044756b093e6d23bb6ac2156e3fc57839b0dac"
+    }
+  },
+  "agent-skills": {
+    "version": "1.0.0",
+    "skills": [
+      "configure-mcp",
+      "connect-a2a",
+      "create-agent-plugin",
+      "validate-agent-plugin"
+    ],
+    "sha256": {
+      ".claude-plugin/plugin.json": "7919b7022cec16575c2e083f11fbb9b6e506f1b4825453ce8b565ee20cbbc653",
+      ".codex-plugin/plugin.json": "0c6d22a434e739894288f2e0db8d242478def6666609301f094a7e8c2cd62189",
+      "mcp.json": "1788697eb2d3aa1caa8da59a62331a92529e24885f0e7151418f915000fbf7fd",
+      "org.pmcro/a2a.json": "79a1d70d08111e3fedbddd5c0de5168958889961c9cb270a174757da579c2221",
+      "org.pmcro/README.md": "2ecf960a4cec389b8a74aed13010f1f85f865dda08bf5862a71da820096807f7",
+      "plugin.json": "35fc179b0a21659ab9ac88c5b282ce110a1b2ec522912463534084341d540785",
+      "README.md": "99245ff4285b94d17d5a1a0d4742533ee7bf65efba09e05281aaa785af70f29c",
+      "skills/configure-mcp/assets/mcp-example.json": "8240818752177cee43fcdf4da16f45b418b05984d16e28faed0afccad1e40aa9",
+      "skills/configure-mcp/references/mcp.md": "8ab86fb5af4c173535445fda3e97e832bbdec11f5c526dd8c4ea91bc7068740d",
+      "skills/configure-mcp/scripts/configure_mcp.py": "84dc4e8c540a56bdb89c455b9f4ae95e8972b7e882f592eea77d85a029662670",
+      "skills/configure-mcp/SKILL.md": "1a960739bcc732d7c348d748000bbff5b48f79697fa36c6ff29e14d3afca39f6",
+      "skills/connect-a2a/assets/agent-card-example.json": "e1bc3187d19fba84a37bddd5a21334ef2eeedb8c36ad44973a2df43029c9a4da",
+      "skills/connect-a2a/references/a2a.md": "77dd9065d8d5ea2069d58039c70abe122e5bb904dcc354a2add47ec4aede5dfc",
+      "skills/connect-a2a/scripts/connect_a2a.py": "2dd751a7faf548e99bad5118d0a00097095122d1046921adcaa006b10b7212a4",
+      "skills/connect-a2a/SKILL.md": "6aa9566b0c34cf3ba041be4d18b10d303053927898b422f0f3316a55244f1667",
+      "skills/create-agent-plugin/assets/plugin-example.json": "1198364b27f687eb6f6f0c1796e1746d317ab594c0c1fd971c2bee30bd714676",
+      "skills/create-agent-plugin/references/format.md": "5f025f0c41fbe1454a42c0285561ef2b54388ca831453b58f74bd6edde8bad8e",
+      "skills/create-agent-plugin/scripts/scaffold.py": "8697307576d569105194221f6f42c2e3061cd2a78f84c7e88f17519c2714c7fb",
+      "skills/create-agent-plugin/SKILL.md": "186334e02c4e1bd6150b32acf714d951c69d072fe90854dc3af1bef7e15613e8",
+      "skills/validate-agent-plugin/assets/example-report.json": "d618c4d81f5aaa90d1ad1d2e520a735a84c5b0d45ad3b87fd280c106e7985159",
+      "skills/validate-agent-plugin/references/checks.md": "a196d61e76e5d8e33f295b7e8145192c0f2c9427e5733c078fe4d52cdebeb9d8",
+      "skills/validate-agent-plugin/scripts/validate.py": "3f309805bf296d9df105c222e468128bd4fc9792c79a7db0a88c640637e720c7",
+      "skills/validate-agent-plugin/SKILL.md": "978e92efd5c801e4f079a40a9c83912a201a8cfbe5b533ccff77d92850745481"
+    }
+  }
+}

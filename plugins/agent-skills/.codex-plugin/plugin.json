@@ -1,0 +1,15 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "description": "Author and validate Agent Plugins 1.0.0 packages, configure MCP, and bind remote A2A agents using a PMCR-O client extension.",
+  "skills": "./skills/",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "Create a portable Agent Plugins 1.0.0 plugin with skills and optional MCP/A2A connections.",
+    "developerName": "Planner Agent",
+    "displayName": "Agent Skills",
+    "longDescription": "Scaffold and validate Agent Plugins 1.0.0 packages, configure verified MCP servers, and bind remote A2A agents as a client-specific extension.",
+    "shortDescription": "Build portable agent plugins"
+  }
+}

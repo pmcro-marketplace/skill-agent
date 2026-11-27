@@ -1,0 +1,36 @@
+{
+    "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "author":  {
+                   "email":  "planneragent001@gmail.com",
+                   "name":  "Planner Agent"
+               },
+    "description":  "Author and validate Agent Plugins 1.0.0 packages, configure MCP, and bind remote A2A agents using a PMCR-O client extension.",
+    "extensions":  {
+                       "com.openai":  {
+                                          "interface":  {
+                                                            "capabilities":  [
+
+                                                                             ],
+                                                            "category":  "Productivity",
+                                                            "defaultPrompt":  "Create a portable Agent Plugins 1.0.0 plugin with skills and optional MCP/A2A connections.",
+                                                            "developerName":  "Planner Agent",
+                                                            "displayName":  "Agent Skills",
+                                                            "longDescription":  "Scaffold and validate Agent Plugins 1.0.0 packages, configure verified MCP servers, and bind remote A2A agents as a client-specific extension.",
+                                                            "shortDescription":  "Build portable agent plugins"
+                                                        }
+                                      },
+                       "org.pmcro":  {
+                                         "a2a":  "./org.pmcro/a2a.json",
+                                         "status":  "No remote A2A agent is configured by default."
+                                     }
+                   },
+    "keywords":  [
+                     "agent-skills",
+                     "agent-plugins",
+                     "mcp",
+                     "a2a",
+                     "pmcro"
+                 ],
+    "name":  "agent-skills",
+    "version":  "1.0.0"
+}
