@@ -1,0 +1,9 @@
+{
+  "name": "pmcro-skill-creator",
+  "version": "0.3.0",
+  "description": "Inspect skill authoring and validation requirements.",
+  "author": {
+    "email": "planneragent001@gmail.com",
+    "name": "Planner Agent"
+  }
+}

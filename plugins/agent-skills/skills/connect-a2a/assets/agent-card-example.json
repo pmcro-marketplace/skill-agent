@@ -1,0 +1,31 @@
+{
+  "name": "Example Agent",
+  "description": "Illustrative only; this is not a deployed agent.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0",
+      "url": "https://example.invalid/a2a"
+    }
+  ],
+  "capabilities": {
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "example",
+      "name": "Example",
+      "description": "Demonstration only",
+      "tags": [
+        "example"
+      ]
+    }
+  ]
+}

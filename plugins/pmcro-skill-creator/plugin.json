@@ -1,0 +1,24 @@
+{
+    "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "author":  {
+                   "email":  "planneragent001@gmail.com",
+                   "name":  "Planner Agent"
+               },
+    "description":  "Inspect skill authoring and validation requirements.",
+    "extensions":  {
+                       "com.openai":  {
+                                          "interface":  {
+                                                            "capabilities":  [
+                                                                                 "Interactive"
+                                                                             ],
+                                                            "category":  "Productivity",
+                                                            "developerName":  "Planner Agent",
+                                                            "displayName":  "PMCR-O skill-creator",
+                                                            "longDescription":  "Inspect skill authoring and validation requirements.",
+                                                            "shortDescription":  "Inspect skill-creator"
+                                                        }
+                                      }
+                   },
+    "name":  "pmcro-skill-creator",
+    "version":  "0.3.0"
+}

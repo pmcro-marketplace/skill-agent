@@ -1,7 +1,11 @@
-# Skill Agent
+﻿# skill-agent
 
-Canonical plugin: `skill`. Human handle: `@skill-agent`.
+PMCRO marketplace in the dotnet/skills layout.
 
-Governed skill discovery and routing, escalating missing plugin-level capabilities to Plugin Agent.
+- plugins/<plugin>/plugin.json, .claude-plugin/plugin.json, .codex-plugin/plugin.json
+- plugins/<plugin>/skills/<skill>/SKILL.md (+ scripts/, references/, assets/)
+- tests/<plugin>/<skill>/eval.yaml
+- marketplace manifests: .github/plugin, .claude-plugin, .cursor-plugin, .agents/plugins
 
-The package follows the invocation contract in `INVOCATION.md`. Legacy packages are not retired by installing this canonical package.
+Install: /plugin marketplace add <org>/skill-agent
+

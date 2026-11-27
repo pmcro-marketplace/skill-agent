@@ -1,0 +1,7 @@
+{
+  "domain": "skill-creator",
+  "plugin": "pmcro-skill-creator",
+  "agent": "pmcro-skill-creator-agent",
+  "target": ".pmcro/skill-creator",
+  "runtime_invocation": "NOT_INVOKED"
+}

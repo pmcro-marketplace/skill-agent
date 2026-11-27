@@ -1,0 +1,44 @@
+{
+  "name": "skill-agent",
+  "interface": {
+    "displayName": "Skill Agent Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "skill",
+      "category": "Developer Tools",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/skill",
+        "source": "local"
+      }
+    },
+    {
+      "name": "pmcro-skill-creator",
+      "category": "Productivity",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/pmcro-skill-creator",
+        "source": "local"
+      }
+    },
+    {
+      "name": "agent-skills",
+      "category": "Productivity",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/agent-skills",
+        "source": "local"
+      }
+    }
+  ]
+}

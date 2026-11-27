@@ -1,0 +1,9 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "description": "Author and validate Agent Plugins 1.0.0 packages, configure MCP, and bind remote A2A agents using a PMCR-O client extension.",
+  "author": {
+    "email": "planneragent001@gmail.com",
+    "name": "Planner Agent"
+  }
+}
